@@ -11,100 +11,252 @@
       gtag('config', 'G-8RKE8VQ4W6');
     </script>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fortjort - Stack gold, build a kingdom | Joe Lint</title>
-    <meta name="description" content="A one-thumb kingdom builder for iPhone and iPad. Stack the gold raiders drop, build a fort from logs to iron, and march on their warcamps. Free to start.">
+    <title>Fortjort: Castle Defense With No Ads, for iPhone and iPad</title>
+    <meta name="description" content="The game those mobile ads promise: steer a King with one thumb, stack the gold raiders drop, and build a fort from logs to stone to iron. No ads. The first two lands are free.">
     <meta name="apple-itunes-app" content="app-id=6829081540">
     <link rel="icon" type="image/png" href="icon.png">
     <link rel="apple-touch-icon" href="icon.png">
-    <meta property="og:title" content="Fortjort - Stack gold, build a kingdom">
-    <meta property="og:description" content="A one-thumb kingdom builder for iPhone and iPad. Stack the gold, build your fort, burn the raiders' warcamps.">
+    <meta property="og:title" content="Fortjort: the game those mobile ads promise">
+    <meta property="og:description" content="Steer a King with one thumb, stack the gold, build a fort from logs to stone to iron. No ads. iPhone and iPad.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://joelint.com/apps/fortjort/">
     <meta property="og:image" content="https://joelint.com/apps/fortjort/og.png">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://joelint.com/apps/fortjort/">
-    <script type="application/ld+json">{"@context": "https://schema.org", "@type": ["MobileApplication", "Product"], "@id": "https://joelint.com/apps/fortjort/#app", "name": "Fortjort", "url": "https://joelint.com/apps/fortjort/", "description": "A one-thumb kingdom builder for iPhone and iPad. Stack the gold raiders drop, build a fort from logs to stone to iron, and march on their warcamps.", "applicationCategory": "GameApplication", "operatingSystem": "iOS, iPadOS", "inLanguage": "en", "image": "https://joelint.com/apps/fortjort/icon.png", "screenshot": ["https://joelint.com/apps/fortjort/screen-1-stack.jpg", "https://joelint.com/apps/fortjort/screen-2-build.jpg", "https://joelint.com/apps/fortjort/screen-3-raid.jpg", "https://joelint.com/apps/fortjort/screen-4-camp.jpg", "https://joelint.com/apps/fortjort/screen-5-frost.jpg"], "author": {"@type": "Person", "name": "Joe Lint", "url": "https://joelint.com/"}, "installUrl": "https://apps.apple.com/us/app/fortjort/id6829081540", "sameAs": ["https://apps.apple.com/us/app/fortjort/id6829081540"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": ["MobileApplication", "Product"], "@id": "https://joelint.com/apps/fortjort/#app", "name": "Fortjort: Castle Defense", "alternateName": "Fortjort", "url": "https://joelint.com/apps/fortjort/", "description": "A one-thumb castle defense game for iPhone and iPad. Stack the gold raiders drop, build a fort from logs to stone to iron, and march on their warcamps. No ads.", "applicationCategory": "GameApplication", "operatingSystem": "iOS, iPadOS", "inLanguage": "en", "image": "https://joelint.com/apps/fortjort/icon.png", "screenshot": ["https://joelint.com/apps/fortjort/media/shot-1.webp", "https://joelint.com/apps/fortjort/media/shot-2.webp", "https://joelint.com/apps/fortjort/media/shot-3.webp", "https://joelint.com/apps/fortjort/media/shot-4.webp", "https://joelint.com/apps/fortjort/media/shot-5.webp"], "author": {"@type": "Person", "name": "Joe Lint", "url": "https://joelint.com/"}, "installUrl": "https://apps.apple.com/us/app/fortjort/id6829081540", "sameAs": ["https://apps.apple.com/us/app/fortjort/id6829081540"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Does Fortjort have ads?", "acceptedAnswer": {"@type": "Answer", "text": "No. There are no ads anywhere in Fortjort, no energy timers and no subscriptions."}}, {"@type": "Question", "name": "How much does Fortjort cost?", "acceptedAnswer": {"@type": "Answer", "text": "The download is free and the first two lands, the Meadow and Millbrook, are free to play. One $4.99 purchase unlocks the other four lands and their bosses, for good. It works with Family Sharing."}}, {"@type": "Question", "name": "Does Fortjort play offline?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. It needs no account and no connection."}}, {"@type": "Question", "name": "Is Fortjort like the mobile ads?", "acceptedAnswer": {"@type": "Answer", "text": "That's the idea. You steer a King with one thumb while your squad fights on its own, the gold raiders drop stacks up on his back, and you spend it on pads on the ground that build walls, towers and barracks."}}, {"@type": "Question", "name": "Is Fortjort on Android?", "acceptedAnswer": {"@type": "Answer", "text": "Not yet. It's on iPhone and iPad."}}]}]}</script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
             --sky: #4fb0ff;
             --royal: #1a3696;
             --navy: #16224a;
             --gold: #ffe27a;
+            --gold-deep: #f2b62c;
             --text: #1c2340;
             --muted: #5d6685;
             --surface: #f3f6fc;
+            --line: #e1e7f3;
         }
         * { box-sizing: border-box; }
-        body { margin: 0; font: 17px/1.6 'DM Sans', system-ui, sans-serif; color: var(--text); background: #fff; }
+        html { -webkit-text-size-adjust: 100%; }
+        body { margin: 0; font: 17px/1.6 'DM Sans', system-ui, sans-serif; color: var(--text); background: #fff; overflow-x: hidden; }
         a { color: #1a5fd0; }
+        img, video { display: block; max-width: 100%; }
+        .display { font-family: 'Lilita One', system-ui, sans-serif; font-weight: 400; letter-spacing: 0.3px; }
+
+        /* Hero */
         .hero {
             background: radial-gradient(circle at 50% 8%, #bfeaff 0%, var(--sky) 30%, var(--royal) 100%);
-            color: #fff; text-align: center; padding: 64px 20px 72px;
+            color: #fff; text-align: center; padding: 56px 20px 64px;
         }
-        .hero img.icon { width: 148px; height: 148px; border-radius: 22.37%; box-shadow: 0 14px 40px rgba(8, 18, 70, 0.45); }
-        .title {
-            font-family: 'Lilita One', system-ui, sans-serif; font-weight: 400; letter-spacing: 0.5px;
-            font-size: clamp(48px, 9vw, 76px); margin: 22px 0 0; line-height: 1;
-            -webkit-text-stroke: 0; text-shadow: 0 4px 0 var(--navy), 0 8px 18px rgba(8, 18, 70, 0.45);
-        }
-        .tagline { font-family: 'Lilita One', system-ui, sans-serif; color: var(--gold); font-size: clamp(22px, 4vw, 30px); margin: 14px 0 0; text-shadow: 0 3px 0 var(--navy); }
-        .pitch { max-width: 600px; margin: 22px auto 0; font-size: 18px; opacity: 0.95; }
-        .ctas { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; margin-top: 30px; }
-        .btn { display: inline-block; padding: 14px 24px; border-radius: 999px; font-weight: 600; text-decoration: none; font-size: 16px; }
+        .hero img.icon { width: 132px; height: 132px; margin: 0 auto; border-radius: 22.37%; box-shadow: 0 14px 40px rgba(8, 18, 70, 0.45); }
+        .title { font-size: clamp(52px, 10vw, 80px); margin: 20px 0 0; line-height: 1; text-shadow: 0 4px 0 var(--navy), 0 8px 18px rgba(8, 18, 70, 0.45); }
+        .tagline { color: var(--gold); font-size: clamp(23px, 4.4vw, 32px); line-height: 1.15; margin: 14px auto 0; max-width: 16em; text-shadow: 0 3px 0 var(--navy); }
+        .pitch { max-width: 600px; margin: 20px auto 0; font-size: 18px; opacity: 0.96; }
+        .ctas { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 28px; }
+        .btn { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; border-radius: 999px; font-weight: 700; text-decoration: none; font-size: 16px; }
+        .btn svg { width: 20px; height: 20px; flex: none; }
         .btn.primary { background: #fff; color: var(--royal); box-shadow: 0 6px 18px rgba(8, 18, 70, 0.35); }
+        .btn.primary:hover { background: #f4f8ff; }
         .btn.ghost { border: 2px solid rgba(255, 255, 255, 0.85); color: #fff; }
-        .soon { font-size: 14px; margin-top: 14px; opacity: 0.85; }
-        .shots { display: flex; gap: 18px; overflow-x: auto; padding: 36px 20px 12px; scroll-snap-type: x mandatory; justify-content: safe center; }
-        .shots img { width: 220px; height: auto; border-radius: 20px; flex: none; scroll-snap-align: center; box-shadow: 0 8px 26px rgba(16, 34, 74, 0.25); }
-        main { max-width: 760px; margin: 0 auto; padding: 20px 20px 40px; }
-        h2 { font-family: 'Lilita One', system-ui, sans-serif; font-weight: 400; font-size: 32px; color: var(--royal); margin: 40px 0 8px; }
-        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 16px; }
-        .card { background: var(--surface); border-radius: 18px; padding: 18px 20px; }
-        .card h3 { margin: 0 0 6px; font-size: 18px; }
+        .fine { font-size: 14.5px; margin: 14px 0 0; opacity: 0.9; }
+
+        /* The art band under the hero */
+        .band { position: relative; background: #6cbf4a; }
+        .band img { width: 100%; height: clamp(260px, 42vw, 640px); object-fit: cover; object-position: 50% 55%; }
+        .band::after { content: ""; position: absolute; inset: 0; box-shadow: inset 0 14px 18px -12px rgba(8, 18, 70, 0.45); pointer-events: none; }
+
+        main { max-width: 1040px; margin: 0 auto; padding: 0 20px 24px; }
+        section { padding-top: 64px; }
+        .kicker { font-weight: 700; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-deep); margin: 0 0 6px; }
+        h2 { font-family: 'Lilita One', system-ui, sans-serif; font-weight: 400; font-size: clamp(30px, 5vw, 40px); line-height: 1.1; color: var(--royal); margin: 0 0 14px; }
+        .narrow { max-width: 720px; margin: 0 auto; }
+
+        /* The ad, made playable */
+        .made { display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr); gap: 48px; align-items: center; }
+        .phone { position: relative; width: 100%; max-width: 300px; margin: 0 auto; border-radius: 40px; padding: 10px; background: #0f1630; box-shadow: 0 24px 60px rgba(16, 34, 74, 0.35); }
+        .phone video { width: 100%; aspect-ratio: 540 / 1170; border-radius: 31px; background: #1c2a52; object-fit: cover; }
+        .checks { list-style: none; margin: 18px 0 22px; padding: 0; display: grid; gap: 10px; }
+        .checks li { display: grid; grid-template-columns: 28px 1fr; gap: 10px; align-items: start; }
+        .checks li::before { content: ""; width: 24px; height: 24px; margin-top: 2px; border-radius: 50%; background: var(--gold) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2316224a' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center / 15px no-repeat; }
+        .more { font-weight: 700; text-decoration: none; }
+        .more:hover { text-decoration: underline; }
+
+        /* Screenshots */
+        .shots { display: flex; gap: 16px; overflow-x: auto; padding: 8px 20px 18px; width: 100vw; margin-left: calc(50% - 50vw); scroll-snap-type: x mandatory; justify-content: safe center; scrollbar-width: thin; }
+        .shots img { width: 230px; height: auto; aspect-ratio: 600 / 1305; border-radius: 22px; flex: none; scroll-snap-align: center; box-shadow: 0 10px 28px rgba(16, 34, 74, 0.22); }
+
+        /* What you do */
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; }
+        .card { background: var(--surface); border-radius: 18px; padding: 20px 22px; }
+        .card h3 { margin: 0 0 6px; font-size: 19px; }
         .card p { margin: 0; color: var(--muted); font-size: 16px; }
-        .price { background: linear-gradient(135deg, #fff7d6, #ffe9a8); border-radius: 18px; padding: 20px 22px; margin-top: 18px; }
-        footer { text-align: center; padding: 28px 20px 40px; color: var(--muted); font-size: 15px; }
+
+        /* Six lands */
+        .lands { list-style: none; padding: 0; margin: 20px 0 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; counter-reset: land; }
+        @media (min-width: 600px) { .lands { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+        .lands li { counter-increment: land; border: 2px solid var(--line); border-radius: 16px; padding: 14px 16px; }
+        .lands li::before { content: counter(land); display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--royal); color: #fff; font: 14px 'Lilita One', sans-serif; margin-bottom: 8px; }
+        .lands strong { display: block; font-size: 16px; }
+        .lands span { color: var(--muted); font-size: 14.5px; }
+        .lands li.free { border-color: #b9e3a5; background: #f3fbef; }
+        .lands .tag { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: #2f8f2f; color: #fff; font-size: 12px; font-weight: 700; vertical-align: 2px; }
+
+        /* Price */
+        .price { display: grid; grid-template-columns: 1fr auto; gap: 20px 32px; align-items: center; background: linear-gradient(135deg, #fff7d6, #ffe9a8); border-radius: 24px; padding: 28px 30px; }
+        .price h2 { margin-bottom: 8px; }
+        .price p { margin: 0; }
+        .price .big { font-family: 'Lilita One', sans-serif; font-size: 64px; line-height: 1; color: var(--navy); text-align: center; }
+        .price .big small { display: block; font: 600 14px 'DM Sans', sans-serif; color: var(--muted); margin-top: 6px; }
+
+        /* FAQ */
+        details { border-bottom: 1px solid var(--line); padding: 14px 0; }
+        details:first-of-type { border-top: 1px solid var(--line); }
+        summary { cursor: pointer; font-weight: 700; font-size: 18px; list-style: none; display: flex; justify-content: space-between; gap: 16px; }
+        summary::-webkit-details-marker { display: none; }
+        summary::after { content: "+"; font: 26px/1 'Lilita One', sans-serif; color: var(--royal); }
+        details[open] summary::after { content: "\2013"; }
+        details p { margin: 10px 0 2px; color: var(--muted); }
+
+        /* Reading */
+        .reads { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+        .read { display: block; text-decoration: none; color: inherit; border-radius: 20px; padding: 22px 24px; background: var(--royal); color: #fff; transition: transform 0.15s ease; }
+        .read:nth-child(2) { background: var(--navy); }
+        .read:hover { transform: translateY(-2px); }
+        .read .kicker { color: var(--gold); }
+        .read h3 { font-family: 'Lilita One', sans-serif; font-weight: 400; font-size: 24px; line-height: 1.15; margin: 0 0 8px; }
+        .read p { margin: 0; opacity: 0.88; font-size: 16px; }
+
+        .final { text-align: center; }
+        .final .btn.primary { background: var(--royal); color: #fff; }
+        .final .btn.primary:hover { background: #142c7c; }
+        .press { color: var(--muted); font-size: 15.5px; margin-top: 18px; }
+
+        footer { text-align: center; padding: 40px 20px 44px; color: var(--muted); font-size: 15px; }
         footer a { margin: 0 8px; }
         footer .jl-logo { display: block; width: 78px; max-width: 100%; margin: 14px auto 6px; }
         footer .jl-logo img { display: block; width: 100%; height: auto; }
-        @media (max-width: 480px) { footer .jl-logo { width: 72px; } }
+
+        @media (max-width: 760px) {
+            .made { grid-template-columns: 1fr; gap: 32px; }
+            .phone { max-width: 260px; }
+            .price { grid-template-columns: 1fr; padding: 24px 22px; }
+            .price .big { text-align: left; }
+            section { padding-top: 52px; }
+        }
+        @media (prefers-reduced-motion: reduce) { .read { transition: none; } }
     </style>
 </head>
 <body>
     <header class="hero">
-        <img class="icon" src="icon.png" alt="Fortjort app icon: a crowned King with a tower of gold coins" width="148" height="148">
-        <h1 class="title">Fortjort</h1>
-        <p class="tagline">Stack gold. Build a kingdom.</p>
-        <p class="pitch">Raiders have overrun the kingdom. Steer with one thumb while your squad fights on its own, pile the gold they drop on your back, and build a fort that holds while you march on their warcamp.</p>
+        <img class="icon" src="icon.png" alt="Fortjort app icon: a crowned King with a tower of gold coins" width="132" height="132">
+        <h1 class="title display">Fortjort</h1>
+        <p class="tagline display">The game those mobile ads promise.</p>
+        <p class="pitch">Steer a King with one thumb while your squad fights on its own. The gold raiders drop piles up on his back, and wherever you spend it, walls, towers and barracks go up. Hold the fort, then march on their warcamp.</p>
         <div class="ctas">
-            <a class="btn primary" href="https://apps.apple.com/us/app/fortjort/id6829081540">Download on the App Store</a>
-            <a class="btn ghost" href="support/">Support</a>
+            <a class="btn primary" href="https://apps.apple.com/app/apple-store/id6829081540?pt=128252138&amp;ct=web&amp;mt=8">Download on the App Store</a>
+            <a class="btn ghost" href="#watch">Watch it play</a>
         </div>
-        <p class="soon">Free for iPhone and iPad. Unlock the whole kingdom for $4.99.</p>
+        <p class="fine">Free on iPhone and iPad. No ads. The first two lands are free; $4.99 once unlocks the rest.</p>
     </header>
 
-    <div class="shots" aria-label="Screenshots">
-        <img src="screen-1-stack.jpg" alt="Stack the gold: the King runs with a tower of coins on his back" loading="lazy">
-        <img src="screen-2-build.jpg" alt="Build your fort: coins pour into a new wall section" loading="lazy">
-        <img src="screen-3-raid.jpg" alt="Hold the walls: raiders strike the gate at dusk" loading="lazy">
-        <img src="screen-4-camp.jpg" alt="Burn their camp: the squad besieges the Raider King's warcamp" loading="lazy">
-        <img src="screen-5-frost.jpg" alt="Free the kingdom: the Frost Giant's ice in Frost Pass" loading="lazy">
+    <div class="band">
+        <picture>
+            <source media="(max-width: 700px)" srcset="media/hero-tall.webp">
+            <img src="media/hero-wide.webp" alt="The King stands at the gate of an iron fort, a tower of gold coins on his back and his squad of archers around him" width="2400" height="1029" fetchpriority="high">
+        </picture>
     </div>
 
     <main>
-        <h2>What you do</h2>
-        <div class="grid">
-            <div class="card"><h3>Build</h3><p>Barracks, archer towers, catapults and treasuries, behind walls that grow from logs to stone to iron.</p></div>
-            <div class="card"><h3>Fight</h3><p>Raids hit at dusk: brutes, shield walls, siege rams and shamans. Six bosses, from the Warlord to the Raider King.</p></div>
-            <div class="card"><h3>Explore</h3><p>Six lands, from the Meadow to Frost Pass and Raider Keep. March on with your squad, your gold and your upgrades.</p></div>
-            <div class="card"><h3>Play your way</h3><p>Easy, Normal and Hard, plus Chris mode, where one blow brings down the Keep. Plays offline.</p></div>
-        </div>
-        <div class="price">
-            <strong>One price, no ads.</strong> Fortjort is free, and the Meadow and Millbrook are free to play. One $4.99 purchase unlocks the whole kingdom: four more lands and their bosses. No ads, no energy timers, no subscriptions.
-        </div>
+        <section id="watch" class="made">
+            <div class="phone">
+                <video src="media/preview.mp4" poster="media/preview-poster.webp" muted loop playsinline preload="metadata" aria-label="Fortjort gameplay: the King runs with a stack of gold, pours it into a wall, holds off a raid at dusk, rebuilds the fort in stone then iron, and marches on the warcamp"></video>
+            </div>
+            <div>
+                <p class="kicker">The ad, made playable</p>
+                <h2>You've seen the ad. This is the game.</h2>
+                <p>A little king runs around, gold stacks up on his back, and he spends it on squares on the ground to build archers and walls. Then you install it, and it's a different game. I kept seeing that ad and wanted to play it, so I built it.</p>
+                <ul class="checks">
+                    <li>One thumb steers the King. Your squad fights on its own.</li>
+                    <li>Every coin the raiders drop lands on your stack.</li>
+                    <li>Stand on a pad and the gold pours in: walls, towers, catapults, barracks.</li>
+                    <li>Raids hit the gate at dusk. The fort grows from logs to stone to iron.</li>
+                </ul>
+                <a class="more" href="games-like-the-ads/">Why the ads never match the game &rarr;</a>
+            </div>
+        </section>
+
+        <section>
+            <div class="narrow" style="text-align:center">
+                <p class="kicker">Screenshots</p>
+                <h2>Stack it, build it, hold it</h2>
+            </div>
+            <div class="shots" aria-label="Screenshots">
+                <img src="media/shot-1.webp" width="600" height="1305" alt="The game from the ads: stack gold, build a fort, no ads. The King runs with a tower of coins." loading="lazy">
+                <img src="media/shot-2.webp" width="600" height="1305" alt="Build your fort: from log walls to stone and iron" loading="lazy">
+                <img src="media/shot-3.webp" width="600" height="1305" alt="Hold the walls: raiders strike at dusk" loading="lazy">
+                <img src="media/shot-4.webp" width="600" height="1305" alt="Burn their camp, then topple the Raider King" loading="lazy">
+                <img src="media/shot-5.webp" width="600" height="1305" alt="Free the kingdom: six lands, six bosses" loading="lazy">
+            </div>
+        </section>
+
+        <section class="narrow">
+            <p class="kicker">What you do</p>
+            <h2>Build, fight, march on</h2>
+            <div class="grid">
+                <div class="card"><h3>Build</h3><p>Barracks, archer towers, catapults and treasuries, behind walls that grow from logs to stone to iron.</p></div>
+                <div class="card"><h3>Fight</h3><p>Raids come at dusk: brutes, shield walls, siege rams and shamans. Give each tower fire, frost or a ballista.</p></div>
+                <div class="card"><h3>March</h3><p>Raise the Rally Banner and lead your squad out to burn the raiders' warcamp and beat its boss.</p></div>
+                <div class="card"><h3>Your way</h3><p>Easy, Normal and Hard, plus Chris mode, where one blow brings down the Keep. Plays offline.</p></div>
+            </div>
+            <ol class="lands" aria-label="The six lands and their bosses">
+                <li class="free"><strong>The Meadow<span class="tag">Free</span></strong><span>Red Warlord</span></li>
+                <li class="free"><strong>Millbrook<span class="tag">Free</span></strong><span>Twin Brutes</span></li>
+                <li><strong>Pinewood</strong><span>Wood Troll</span></li>
+                <li><strong>Stonecut Quarry</strong><span>Stone Golem</span></li>
+                <li><strong>Frost Pass</strong><span>Frost Giant</span></li>
+                <li><strong>Raider Keep</strong><span>Raider King</span></li>
+            </ol>
+        </section>
+
+        <section class="narrow">
+            <div class="price">
+                <div>
+                    <p class="kicker">One price</p>
+                    <h2>No ads. Not one.</h2>
+                    <p>The download is free and so are the first two lands. One purchase unlocks the other four and their bosses, for good, and it works with Family Sharing. No energy timers, no gems, no subscription.</p>
+                    <p style="margin-top:12px"><a class="more" href="iphone-games-with-no-ads/">More iPhone games with no ads &rarr;</a></p>
+                </div>
+                <div class="big">$4.99<small>once, for the whole kingdom</small></div>
+            </div>
+        </section>
+
+        <section class="narrow">
+            <p class="kicker">Questions</p>
+            <h2>Good to know</h2>
+            <details><summary>Does Fortjort have ads?</summary><p>No. There are no ads anywhere in it: no banners, no videos between rounds, no "watch an ad for a reward".</p></details>
+            <details><summary>How much does it cost?</summary><p>The download is free, and the Meadow and Millbrook are free to play. One $4.99 purchase unlocks the other four lands and their bosses for good. It works with Family Sharing.</p></details>
+            <details><summary>How long is it?</summary><p>Six lands and six bosses, about an hour to win the kingdom back. After that, endless raids, and Hard and Chris mode to try it all again on.</p></details>
+            <details><summary>Does it play offline?</summary><p>Yes. No account, no connection, no sign-in.</p></details>
+            <details><summary>iPhone, iPad, Android?</summary><p>iPhone and iPad today. Not on Android yet.</p></details>
+        </section>
+
+        <section class="narrow">
+            <p class="kicker">Reading</p>
+            <h2>About ads, and games without them</h2>
+            <div class="reads">
+                <a class="read" href="games-like-the-ads/"><p class="kicker">Guide</p><h3>Is there a game that's actually like the ads?</h3><p>What the ads show, why the game you install is different, and the few that match.</p></a>
+                <a class="read" href="iphone-games-with-no-ads/"><p class="kicker">List</p><h3>iPhone games with no ads</h3><p>Good games that never show you an ad, and how to spot the ones that will.</p></a>
+            </div>
+        </section>
+
+        <section class="final narrow">
+            <h2>Build the fort</h2>
+            <div class="ctas"><a class="btn primary" href="https://apps.apple.com/app/apple-store/id6829081540?pt=128252138&amp;ct=web&amp;mt=8">Download on the App Store</a></div>
+            <p class="press">Writing about Fortjort or making a video? Ask through the <a href="support/">contact form</a> for a free unlock code and clips.</p>
+        </section>
     </main>
 
     <footer>
@@ -112,5 +264,17 @@
         <a class="jl-logo" href="https://joelint.com" aria-label="Joe Lint"><img src="images/joe-lint-signature.svg" alt="Joe Lint" width="78" height="29"></a>
         <p>&copy; 2026 Fortjort</p>
     </footer>
+
+    <script>
+        // The preview plays while it's on screen, unless the reader has asked for less motion.
+        (function () {
+            var v = document.querySelector('.phone video');
+            if (!v || !('IntersectionObserver' in window)) return;
+            if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { v.controls = true; return; }
+            new IntersectionObserver(function (entries) {
+                entries.forEach(function (e) { if (e.isIntersecting) { var p = v.play(); if (p && p.catch) p.catch(function () { v.controls = true; }); } else { v.pause(); } });
+            }, { threshold: 0.35 }).observe(v);
+        })();
+    </script>
 </body>
 </html>
